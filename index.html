@@ -50,6 +50,8 @@
     .nav .language { border-left: 1px solid var(--line); padding-left: 18px; }
 
     .page[hidden] { display: none; }
+    /* Keep language variants hidden even when component styles set display. */
+    [hidden] { display: none !important; }
     .intro { margin-bottom: 42px; max-width: 675px; font-size: clamp(16px, 2.2vw, 18px); line-height: 1.65; letter-spacing: -0.025em; }
     .person { display: grid; grid-template-columns: 90px 1fr; gap: 20px; align-items: start; margin-bottom: 46px; }
     .avatar { width: 90px; aspect-ratio: 1; object-fit: cover; filter: none; mix-blend-mode: normal; border: 1px solid var(--line); }
